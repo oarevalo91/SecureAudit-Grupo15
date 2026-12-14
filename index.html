@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SecureAudit: consulta de auditoría de aplicaciones para el Grupo 15.">
+<title>SecureAudit | Biblia de Auditoría de Aplicaciones</title>
+<link rel="stylesheet" href="styles.css">
+<script src="fichas.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#resultados">Ir a resultados</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="./" aria-label="SecureAudit, inicio"><span class="logo" aria-hidden="true">✓</span><span>Secure<span class="brand-accent">Audit</span><small>Biblioteca de auditoría</small></span></a>
+<div class="header-right"><a href="#fuentes">Fuentes</a><span class="group">Grupo 15 <span>·</span> Ingeniería de Sistemas</span></div>
+</div></header>
+<main class="container">
+<section class="hero">
+<div><p class="eyebrow">AUDITORÍA DE SISTEMAS / DESARROLLO SEGURO</p><h1>Biblia de Auditoría<br>de Aplicaciones<span>.</span></h1><p>Consulta controles, evidencias, pruebas y riesgos de seguridad en un solo lugar.</p></div>
+<div class="hero-stats"><div><strong>30</strong><span>Fichas de consulta</span></div><div><strong>3</strong><span>Marcos técnicos</span></div><div><strong>5</strong><span>Campos por ficha</span></div></div>
+</section>
+<section class="search-panel" aria-label="Buscar y filtrar">
+<label for="search">Buscar en la biblioteca</label>
+<div class="search-wrap"><span class="magnify" aria-hidden="true"></span><input id="search" type="search" placeholder="Ej. inyección SQL, A05, ANF, CMMI…" autocomplete="off"><button id="clear" type="button">Limpiar</button></div>
+<div class="filters" aria-label="Filtrar por marco">
+<button class="filter active" data-marco="Todos" aria-pressed="true">Todos <span>30</span></button>
+<button class="filter owasp" data-marco="OWASP" aria-pressed="false">OWASP <span>10</span></button>
+<button class="filter iso" data-marco="ISO" aria-pressed="false">ISO/IEC 27034 <span>10</span></button>
+<button class="filter cmmi" data-marco="CMMI" aria-pressed="false">CMMI <span>10</span></button>
+</div></section>
+<div class="workspace">
+<aside class="sidebar" aria-label="Índice de palabras clave"><div class="aside-head"><h2>Índice de conceptos</h2><small>30 palabras clave</small></div><div id="indice"></div></aside>
+<section id="resultados" class="results" tabindex="-1">
+<div class="result-head"><div><p class="eyebrow dark">CATÁLOGO DE CONSULTA</p><h2>Fichas de auditoría</h2><p id="count" role="status" aria-live="polite"></p></div><button id="reset" type="button" class="text-button">Ver todas</button></div>
+<div id="cards" class="cards"></div>
+<noscript>Activa JavaScript para consultar las fichas.</noscript>
+</section></div>
+<section class="sources" id="fuentes"><h2>Referencias y alcance</h2><p>Material de consulta académica. Las evidencias y técnicas son propuestas originales de auditoría; no sustituyen la norma completa ni una evaluación oficial. Toda prueba técnica requiere autorización y un entorno adecuado.</p><div class="source-grid"><article><h3>OWASP</h3><p>Top 10:2025. Clasificación de riesgos, no estándar certificable.</p><a href="https://top10.owasp.org/2025/es/" target="_blank" rel="noopener noreferrer">Consultar fuente oficial</a></article><article><h3>ISO/IEC 27034</h3><p>Parte 1:2011, numerales de la vista pública; incluye procesos, conceptos y auditoría.</p><a href="https://www.iso.org/standard/44378.html" target="_blank" rel="noopener noreferrer">Ficha oficial ISO</a> · <a href="https://cdn.standards.iteh.ai/samples/44378/c231021a5f9b4c2682ce87744a142812/ISO-IEC-27034-1-2011.pdf" target="_blank" rel="noopener noreferrer">Índice de apartados</a></article><article><h3>CMMI</h3><p>Modelo V3.0: referencias por área de práctica, no por nivel de madurez. Aplicación al desarrollo seguro.</p><a href="https://cmmiinstitute.com/" target="_blank" rel="noopener noreferrer">CMMI Institute</a> · <a href="https://dev.cmmiinstitute.com/getattachment/f048f40c-0276-4d4f-aeaf-0883257b05a2/Adoption-Guide-for-CMMI-Credentials.pdf" target="_blank" rel="noopener noreferrer">Guía de adopción</a></article></div></section>
+</main>
+<footer><span>SecureAudit · Grupo 15</span><span>Proyecto académico · Auditoría de Sistemas</span></footer>
+</body></html>
